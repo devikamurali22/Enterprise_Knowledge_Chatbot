@@ -1,0 +1,5 @@
+Project,Owner,Approved_Budget_USD,Spend_To_Date_USD,Remaining_USD,Notes
+Project Alpha,John Smith,50000,32000,18000,"Spend includes dashboard design, data pipeline setup, and Streamlit prototype."
+Project Beta,Priya Nair,42000,27500,14500,"Spend includes model experiments, labeling, and API hosting."
+Project Gamma,Maria Gomez,35000,12000,23000,Spend includes chatbot UI and vector database setup.
+Project Delta,John Smith,60000,8000,52000,Spend includes discovery workshops and architecture planning.
