@@ -96,7 +96,7 @@ Final Answer with Citations
 ### Clone the repository
 
 ```bash
-git clone <your-public-github-repo-url>
+git clone https://github.com/devikamurali22/Enterprise_Knowledge_Chatbot.git
 cd Enterprise_Knowledge_Chatbot
 ```
 
